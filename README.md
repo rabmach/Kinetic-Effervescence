@@ -1,8 +1,6 @@
 # Kinetic-Effervescence
 
-**The kinetic event is 3 entities: the mover, the moved, and the motion itself.**
-
-My posit on what I call the trifecta of motion: balance, gravity, and inertia. Borne from moving safely on construction job sites and athletics and grabbing a cup of coffee; grace, where failure is incorporated into the next move coming from the previous one. The kinetic event is 3 entities: the mover, the moved, and the motion itself.
+## The kinetic event is 3 entities: the mover, the moved, and the motion itself.
 
 Motion is a beautiful thing and a thing to perfect. When my kids were young I would tell them what Bruce Lee said one time: "move like water" because it made absolute sense to me and as I practiced that sort of grace it became pretty apparent to me that not many people grok'd this. You do not exist as an entity seperate from physical forces, physics, and you need to exist at a time and in a place along with everything else, moving through it.
 
