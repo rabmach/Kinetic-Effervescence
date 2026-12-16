@@ -12,7 +12,7 @@ I have been using some coding models these past 7 months to help me develop some
 
 I fed a couple different models my ideas and what I saw as rules, or, postulates; laws. Example after example and scenario after scenario I gave it. I asked; is this real? Is it novel? Am I wasting time? Does what I name already exist, do my tenets break anything, are they real, is KE a worthy endeavor? It became apparent that KE was the named thing that might fit into place right next to what already exists, what is already named. This is no discovery, this is no new science; it is useful, however. There is a place for KE to be known and incorporated so I outlined bigger goals because I saw usage - gym class, in construction, playing an instrument.....
 
-I include in this repository many notes because it's important to see the ingredients of a thing, see how it got fleshed out that another can grok it better and take it from there - I believe in sharing; community.
+I include in this repository many notes because it's important to see the ingredients of a thing, see how it got fleshed out that another can grok it better and take it from there.
 
 ## What's in here
 
